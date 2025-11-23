@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+img{
+    width: 25px;
+    height: 25px;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cv-container{
+    height: 100vh;
+    width: 794px;
+    background-color: gray;
+    display: flex;
+    flex-direction: row;
+}
+
+.left{
+    width: 35%;
+    background-color: #202934;
+    height: 100%;
+}
+
+.yellowThing{
+    width: 100%;
+    height: 10%;
+    background: linear-gradient(to left, #fec207, #fec207, #edb614);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sp1{
+    color: #212935;
+    font-size: 20px;
+}
+
+.downSidebar{
+    height: 85%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.prinfsp{
+    margin-top: 20px;
+    border-bottom: 2px #fec207 solid;
+    width: 80%;
+    color: wheat;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+}
+
+.contIcons{
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+    border-bottom: 2px solid #fec207;
+    padding-bottom: 20px;
+}
+
+.contThings{
+    color: #E6E9EE;
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    gap: 15px;
+}
+
+.housepng{
+    width: 25px;
+    height: 25px;
+}
+
+.skills{
+    color: wheat;
+    align-items: center;
+    width: 80%;
+    display: flex;
+    font-size: 20px;
+}
+
+.skills img{
+    width: 30px;
+    height: 30px;
+}
+
+.skillsdiv{
+    width: 80%;
+    margin-top: 10px;
+    border-bottom: 2px solid #fec207;
+}
+
+.ulLi{
+    color: white;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    padding-top: 10px;
+    padding-left: 15px;
+    padding-bottom: 20px;
+}
+
+.lists{
+    width: 80%;
+    border-bottom: 2px solid #fec207;
+}
+.languages{
+    width: 100%;
+    padding-left: 30px;
+}
+.langss{
+    color: wheat;
+    margin-top: 10px;
+    border-bottom: 2px solid #fec207;
+    width:89%;
+    
+    padding-bottom: 5px;
+}
+
+.langs{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 10px;
+    color: white;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+
+.right{
+    height: 100%;
+    width: 65%;
+    background: linear-gradient(to left, rgb(236, 236, 236), rgb(246, 246, 246));
+    border-left: 1px solid #fec207;
+}
+
+.aboutMe{
+    padding: 10px;
+}
+.aboutMeIcons{
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid #fec207;
+}
+
+.aboutMeIcons img{
+    width: 30px;
+    height: 30px;
+}
+
+.aboutMeIcons span{
+    font-size: 22px;
+}
+.spann{
+    margin-top: 20px;
+}
+.education{
+    margin-top: 30px;
+    width: 95%;
+    margin-left: 2.5%;
+}
+.education img{
+    width: 35px;
+    height: 35px;
+}
+
+.edu{
+    display: flex;
+    flex-direction: row;
+}
+
+.eduspan{
+    width: 95%;
+    color: black;
+    height: 30px;
+    border-bottom: 2px solid #fec207;
+}
+
+.ganatleba{
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+
+.experience{
+    margin-top: 30px;
+    width: 95%;
+    margin-left: 2%;
+}
+
+.experience img{
+    width: 45px;
+    height: 45px;
+}
+
+.exp{
+    display: flex;
+    flex-direction: row;
+}
+
+.expspan{
+    margin-top: 5px;
+    width: 95%;
+    color: black;
+    height: 30px;
+    border-bottom: 2px solid #fec207;
+}
+
+.gamocdileba{
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+
+.gamocdileba ul{
+    width: 80%;
+    margin-left: 30px;
+    margin-top: 15px;
+    color: #353b43;
+}
